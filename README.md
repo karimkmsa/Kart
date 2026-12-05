@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Kart: storefront for the e-commerce API
 
 React + Vite + Tailwind CSS + React Router. Talks to the Express/MongoDB API in
@@ -48,3 +49,6 @@ The frontend works without these, but each one fixes a real problem.
 
 Build with `npm run build` and deploy `dist/` to Vercel. Set `VITE_API_URL` in the Vercel project
 to your deployed API, and add a rewrite of all paths to `/index.html` so refreshing `/cart` works.
+=======
+# Kart
+>>>>>>> c8635402be7bdee46c3dd9f968513802d7f09144
